@@ -1,0 +1,10 @@
+{
+    "name": "GuyMan",
+    "author": "Xaidee",
+    "version_number": "0.1.0",
+    "description": "Add's Guy-Man, a divine warrior.",
+    "dependencies": [
+        "ReturnOfModding-ReturnOfModding-1.1.13",
+        "ReturnsAPI-ReturnsAPI-0.1.37"
+    ]
+}
